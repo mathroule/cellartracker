@@ -80,7 +80,7 @@ Ready to contribute? Here's how to set up `cellartracker` for local development.
    tests, including testing other Python versions with tox::
 
     $ flake8 cellartracker tests
-    $ python setup.py test or pytest
+    $ python -m unittest
     $ tox
 
    To get flake8 and tox, just pip install them into your virtualenv.
@@ -102,9 +102,9 @@ Before you submit a pull request, check that it meets these guidelines:
 2. If the pull request adds functionality, the docs should be updated. Put
    your new functionality into a function with a docstring, and add the
    feature to the list in README.rst.
-3. The pull request should work for Python 3.5, 3.6, 3.7 and 3.8, and for PyPy. Check
-   https://travis-ci.com/mathroule/cellartracker/pull_requests
-   and make sure that the tests pass for all supported Python versions.
+3. The pull request should work for Python 3.11 to 3.15. Check the GitHub Actions
+   checks on your pull request and make sure that the tests pass for all
+   supported Python versions.
 
 Tips
 ----
@@ -125,4 +125,4 @@ $ bump2version patch # possible: major / minor / patch
 $ git push
 $ git push --tags
 
-Travis will then deploy to PyPI if tests pass.
+The Release GitHub Actions workflow will then publish the tag to PyPI.
