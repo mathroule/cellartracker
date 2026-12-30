@@ -10,7 +10,6 @@ Welcome to CellarTracker's documentation!
    usage
    modules
    contributing
-   authors
    history
 
 Indices and tables
