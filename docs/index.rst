@@ -1,5 +1,5 @@
 Welcome to CellarTracker's documentation!
-======================================
+=========================================
 
 .. toctree::
    :maxdepth: 2

@@ -64,6 +64,8 @@ instance/
 
 # Sphinx documentation
 docs/_build/
+docs/cellartracker.rst
+docs/modules.rst
 
 # PyBuilder
 target/

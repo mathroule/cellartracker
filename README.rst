@@ -12,8 +12,8 @@ CellarTracker
 .. image:: https://codecov.io/gh/mathroule/cellartracker/branch/main/graph/badge.svg
         :target: https://codecov.io/gh/mathroule/cellartracker
 
-.. image:: https://readthedocs.org/projects/cellartracker/badge/?version=latest
-        :target: https://cellartracker.readthedocs.io/en/latest/?badge=latest
+.. image:: https://github.com/mathroule/cellartracker/actions/workflows/docs.yml/badge.svg?branch=main
+        :target: https://mathroule.github.io/cellartracker/
         :alt: Documentation Status
 
 
@@ -27,7 +27,7 @@ Python package to export CellarTracker data.
 
 
 * Free software: MIT license
-* Documentation: https://cellartracker.readthedocs.io.
+* Documentation: https://mathroule.github.io/cellartracker/
 
 
 Features
