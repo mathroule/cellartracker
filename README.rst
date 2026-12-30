@@ -17,12 +17,6 @@ CellarTracker
         :alt: Documentation Status
 
 
-.. image:: https://pyup.io/repos/github/mathroule/cellartracker/shield.svg
-     :target: https://pyup.io/repos/github/mathroule/cellartracker/
-     :alt: Updates
-
-
-
 Python package to export CellarTracker data.
 
 
