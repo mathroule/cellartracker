@@ -118,11 +118,15 @@ Deploying
 ---------
 
 A reminder for the maintainers on how to deploy.
-Make sure all your changes are committed (including an entry in HISTORY.rst).
-Then run::
 
-$ bump2version patch # possible: major / minor / patch
-$ git push
-$ git push --tags
+1. In a pull request, add an entry for the new version in HISTORY.rst and
+   bump the version::
 
-The Release GitHub Actions workflow will then publish the tag to PyPI.
+    $ bump2version patch # possible: major / minor / patch
+
+2. Merge the pull request.
+3. Run the `Release workflow`_ on ``main``. It runs the checks, publishes the
+   package to PyPI with trusted publishing, then creates the ``<version>``
+   tag and the GitHub release.
+
+.. _Release workflow: https://github.com/mathroule/cellartracker/actions/workflows/release.yml
