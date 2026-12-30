@@ -18,7 +18,7 @@ jobs:
           python-version-file: .python-version
       - name: Check tag matches package version
         run: |
-          version=$(python setup.py --version)
+          version=$(python -c "import re; print(re.search(r\"__version__ = '([^']+)'\", open('cellartracker/__init__.py').read())[1])")
           if [ "$version" != "$GITHUB_REF_NAME" ]; then
             echo "::error::Tag $GITHUB_REF_NAME does not match package version $version"
             exit 1
