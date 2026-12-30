@@ -4,6 +4,8 @@ from enum import Enum
 
 
 class CellarTrackerFormat(Enum):
+    """Formats the CellarTracker data export can return."""
+
     html = "html"
     xml = "xml"
     tab = "tab"
@@ -11,6 +13,8 @@ class CellarTrackerFormat(Enum):
 
 
 class CellarTrackerTable(Enum):
+    """Tables the CellarTracker data export can return."""
+
     List = "List"
     Inventory = "Inventory"
     Notes = "Notes"

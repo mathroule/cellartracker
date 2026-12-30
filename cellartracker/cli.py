@@ -1,4 +1,4 @@
-"""Console script for CellarTracker"""
+"""Command line interface for CellarTracker."""
 import argparse
 import sys
 
@@ -7,22 +7,30 @@ from .enum import CellarTrackerFormat, CellarTrackerTable
 
 
 def main():
-    """Console script for CellarTracker"""
-    parser = argparse.ArgumentParser()
+    """Print one CellarTracker export table to standard output."""
+    parser = argparse.ArgumentParser(
+        description='Export your data from CellarTracker.',
+        formatter_class=argparse.RawDescriptionHelpFormatter,
+        epilog=(
+            'examples:\n'
+            '  cellartracker -u HANDLE -p PASSWORD\n'
+            '  cellartracker -u HANDLE -p PASSWORD -t Inventory -f csv\n'
+        ),
+    )
     parser.add_argument('-u', '--username',
                         required=True,
-                        help='Username from CellarTracker')
+                        help='CellarTracker handle (user name)')
     parser.add_argument('-p', '--password',
                         required=True,
-                        help='Password from CellarTracker')
+                        help='CellarTracker password')
     parser.add_argument('-t', '--table',
                         required=False,
-                        help='Table from CellarTracker',
+                        help='table to export (default: %(default)s)',
                         choices=CellarTrackerTable.__members__,
                         default=CellarTrackerTable.List.value)
     parser.add_argument('-f', '--format',
                         required=False,
-                        help='Format from CellarTracker',
+                        help='output format (default: %(default)s)',
                         choices=CellarTrackerFormat.__members__,
                         default=CellarTrackerFormat.tab.value)
     args = parser.parse_args()

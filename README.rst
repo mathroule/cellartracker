@@ -27,9 +27,41 @@ Python package to export CellarTracker data.
 Features
 --------
 
-Use the `CellarTracker export data`_ capabilities.
+Read your cellar from the `CellarTracker export data`_ feature: wine list,
+inventory, purchases, pending deliveries, consumption history, bottles,
+drinking availability, notes, reviews and tags.
+
+* Python API returning each table as a list of dicts
+* ``cellartracker`` command to print any table as tab, CSV, XML or HTML
+
+Requires Python 3.11 or later.
 
 .. _CellarTracker export data: https://support.cellartracker.com/article/29-exporting-data
+
+
+Quick start
+-----------
+
+.. code-block:: console
+
+    $ pip install cellartracker
+
+.. code-block:: python
+
+    from cellartracker import cellartracker
+
+    client = cellartracker.CellarTracker(username, password)
+    for wine in client.get_list():
+        print(wine["Vintage"], wine["Wine"], wine["Quantity"])
+
+.. code-block:: console
+
+    $ cellartracker -u HANDLE -p PASSWORD -t Inventory -f csv
+
+Log in with your CellarTracker handle (user name) and password. See the
+documentation_ for every table and option.
+
+.. _documentation: https://mathroule.github.io/cellartracker/usage.html
 
 
 Credits
