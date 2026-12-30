@@ -2,12 +2,6 @@
 History
 =======
 
-1.2.1 (2026-12-30)
-------------------
-
-* Fix the release workflow version check, which stopped 1.2.0 from being
-  published to PyPI. This release contains everything listed under 1.2.0.
-
 1.2.0 (2026-12-30)
 ------------------
 
