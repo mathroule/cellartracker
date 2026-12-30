@@ -127,6 +127,7 @@ A reminder for the maintainers on how to deploy.
 2. Merge the pull request.
 3. Run the `Release workflow`_ on ``main``. It runs the checks, publishes the
    package to PyPI with trusted publishing, then creates the ``<version>``
-   tag and the GitHub release.
+   tag and the GitHub release and publishes the documentation to GitHub
+   Pages.
 
 .. _Release workflow: https://github.com/mathroule/cellartracker/actions/workflows/release.yml

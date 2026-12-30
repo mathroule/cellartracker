@@ -1,7 +1,8 @@
 name: Release
 
 # Publishes the version in cellartracker/__init__.py to PyPI, tags it
-# (<version>) and creates the matching GitHub release.
+# (<version>), creates the matching GitHub release and publishes the
+# documentation to GitHub Pages.
 #
 # To release: bump the version and add its HISTORY.rst entry in a pull
 # request, merge it, then run this workflow from the Actions tab on main.
@@ -105,3 +106,12 @@ jobs:
           --target "${GITHUB_SHA}"
           --title "${VERSION}"
           --generate-notes
+
+  docs:
+    name: Publish documentation
+    needs: publish
+    permissions:
+      contents: read
+      pages: write # deploy to GitHub Pages
+      id-token: write # GitHub Pages deployment
+    uses: ./.github/workflows/docs.yml

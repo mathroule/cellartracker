@@ -12,9 +12,9 @@ CellarTracker
 .. image:: https://codecov.io/gh/mathroule/cellartracker/branch/main/graph/badge.svg
         :target: https://codecov.io/gh/mathroule/cellartracker
 
-.. image:: https://github.com/mathroule/cellartracker/actions/workflows/docs.yml/badge.svg?branch=main
+.. image:: https://img.shields.io/badge/docs-GitHub%20Pages-blue.svg
         :target: https://mathroule.github.io/cellartracker/
-        :alt: Documentation Status
+        :alt: Documentation
 
 
 Python package to export CellarTracker data.
