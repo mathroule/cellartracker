@@ -2,6 +2,15 @@
 History
 =======
 
+1.2.1 (2026-12-30)
+------------------
+
+* Document every public class and method, the command line options, and
+  the main columns of each export table.
+* Fix the ``requests`` dependency declaration in ``setup.py``.
+* Test every export table and the command line, with full coverage.
+* Release from a manual GitHub Actions run, then publish the documentation.
+
 1.2.0 (2026-12-30)
 ------------------
 
