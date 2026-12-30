@@ -72,7 +72,7 @@ language = 'en'
 exclude_patterns = ['_build', 'Thumbs.db', '.DS_Store']
 
 # The name of the Pygments (syntax highlighting) style to use.
-pygments_style = 'sphinx'
+# Furo picks matching light and dark code highlighting styles.
 
 # If true, `todo` and `todoList` produce output, else they produce nothing.
 todo_include_todos = False
@@ -83,13 +83,35 @@ todo_include_todos = False
 # The theme to use for HTML and HTML Help pages.  See the documentation for
 # a list of builtin themes.
 #
-html_theme = 'sphinx_rtd_theme'
+html_theme = 'furo'
+html_title = 'CellarTracker'
 
-# Theme options are theme-specific and customize the look and feel of a
-# theme further.  For a list of options available for each theme, see the
-# documentation.
-#
-# html_theme_options = {}
+# Wine colours in the spirit of CellarTracker. Every pair meets WCAG AA
+# contrast (links: 10:1 on white in light mode, 8.5:1 in dark mode).
+WINE = '#7b1e3a'
+WINE_LIGHT = '#e89aac'
+
+html_theme_options = {
+    'light_css_variables': {
+        'color-brand-primary': WINE,
+        'color-brand-content': WINE,
+        'color-brand-visited': '#5c1630',
+        'color-sidebar-background': '#f8f1ee',
+        'color-sidebar-item-background--hover': '#efe2dd',
+        'color-highlight-on-target': '#f6e3e8',
+    },
+    'dark_css_variables': {
+        'color-brand-primary': WINE_LIGHT,
+        'color-brand-content': WINE_LIGHT,
+        'color-brand-visited': '#d58a9c',
+        'color-sidebar-background': '#1f1418',
+        'color-sidebar-item-background--hover': '#2c1c22',
+        'color-highlight-on-target': '#3a1f28',
+    },
+    'source_repository': 'https://github.com/mathroule/cellartracker/',
+    'source_branch': 'main',
+    'source_directory': 'docs/',
+}
 
 # Add any paths that contain custom static files (such as style sheets) here,
 # relative to this directory. They are copied after the builtin static files,
