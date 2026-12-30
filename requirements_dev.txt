@@ -5,5 +5,5 @@ watchdog==6.0.0
 flake8==7.5.0
 tox==4.23.2
 coverage==7.18.1
-Sphinx==9.2.0
+-r docs/requirements.txt
 twine==7.0.0

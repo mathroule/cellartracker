@@ -6,6 +6,8 @@ updates:
       interval: monthly
 
   - package-ecosystem: pip
-    directory: /
+    directories:
+      - /
+      - /docs
     schedule:
       interval: monthly
