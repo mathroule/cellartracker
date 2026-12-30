@@ -2,6 +2,12 @@
 History
 =======
 
+1.2.2 (2026-12-30)
+------------------
+
+* Use a wine-coloured Furo theme for the documentation, with light and dark
+  modes.
+
 1.2.1 (2026-12-30)
 ------------------
 
