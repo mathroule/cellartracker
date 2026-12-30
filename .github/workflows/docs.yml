@@ -1,17 +1,17 @@
 name: Docs
 
+# Builds the documentation on pull requests. The Release workflow calls it to
+# publish the documentation to GitHub Pages once the package is on PyPI.
 on:
-  push:
-    branches: [main]
   pull_request:
-  workflow_dispatch:
+  workflow_call:
 
 permissions:
   contents: read
 
 concurrency:
-  group: ${{ github.workflow }}-${{ github.ref }}
-  cancel-in-progress: true
+  group: docs-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
   build:
@@ -29,7 +29,7 @@ jobs:
           path: docs/_build/html
 
   deploy:
-    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    if: github.event_name != 'pull_request'
     needs: build
     runs-on: ubuntu-latest
     permissions:
